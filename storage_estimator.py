@@ -8,3 +8,4 @@ seconds = (total_mb * 8) / speed_mbps
 
 print("Total storage: {:.2f} MB".format(total_mb))
 print("Estimated transfer time: {:.2f} seconds".format(seconds))
+print("Total storage: {:.3f} GB".format(total_mb / 1024))
