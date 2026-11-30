@@ -6,5 +6,5 @@ speed_mbps = float(input("Enter transfer speed in Mbps: "))
 total_mb = file_size_mb * number_of_files
 seconds = (total_mb * 8) / speed_mbps
 
-print("Total storage:", total_mb, "MB")
-print("Estimated transfer time:", seconds, "seconds")
+print("Total storage: {:.2f} MB".format(total_mb))
+print("Estimated transfer time: {:.2f} seconds".format(seconds))
